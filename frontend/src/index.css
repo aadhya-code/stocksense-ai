@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: #0f1117;
+  color: #e5e7eb;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.app-header {
+  margin-bottom: 20px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: -0.5px;
+  color: #f3f4f6;
+}
+
+.app-header p {
+  margin: 4px 0 0;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.col-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.panel {
+  background: #171a23;
+  border: 1px solid #2a2f3a;
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.panel h2 {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #d1d5db;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.hint {
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.stock-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.stock-table th {
+  text-align: left;
+  color: #9ca3af;
+  font-weight: 500;
+  padding: 6px 8px;
+  border-bottom: 1px solid #2a2f3a;
+}
+
+.stock-table td {
+  padding: 8px;
+  border-bottom: 1px solid #1f2330;
+}
+
+.stock-table tbody tr {
+  cursor: pointer;
+}
+
+.stock-table tbody tr:hover {
+  background: #1c202c;
+}
+
+.row-selected {
+  background: #1e293b !important;
+}
+
+.row-low td {
+  color: #f87171;
+}
+
+.alert-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.alert-item {
+  border-left: 3px solid #f59e0b;
+  background: #1c1710;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.alert-title {
+  font-weight: 600;
+  color: #fbbf24;
+}
+
+.sku {
+  color: #9ca3af;
+  font-weight: 400;
+}
+
+.alert-meta {
+  color: #9ca3af;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.alert-detail {
+  color: #d1d5db;
+  margin-top: 4px;
+}
+
+.alert-action {
+  margin-top: 4px;
+  color: #f3f4f6;
+}
+
+.loading {
+  color: #9ca3af;
+  padding: 40px;
+  text-align: center;
+  font-size: 14px;
+}
