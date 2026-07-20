@@ -88,3 +88,7 @@ to learn from without needing a licensed dataset.
 - Add supplier lead-time variability per product
 - Add authentication and multi-user roles (warehouse manager vs. admin)
 - Deploy backend + frontend (Render/Railway + Vercel) for a live demo link
+
+## Deployment
+
+Deployment is planned for a future update. The project can currently be run locally by following the setup instructions above.
